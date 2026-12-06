@@ -1,11 +1,11 @@
-# LOG240 — Final Boss 🧪
+# LOG240 — Final Examen Study
 
 Préparation à l'examen final de LOG240 (Tests et maintenance), cours 08 et plus.
 
 ## Démarrer
 
 ```
-git clone https://github.com/ChemsEddineRebouh/log240-final-boss.git
+git clone https://github.com/ChemsEddineRebouh/log240-final-examen-study.git
 ```
 
 Puis ouvre **`index.html`** (double-clic) : ça redirige vers l'interface de QCM.
