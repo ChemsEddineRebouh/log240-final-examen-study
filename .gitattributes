@@ -1,0 +1,2 @@
+# Les PDF restent intacts (aucune conversion de fins de ligne)
+*.pdf binary
