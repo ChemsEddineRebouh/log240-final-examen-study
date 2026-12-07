@@ -13,195 +13,199 @@
 
 ---
 
-## Q1 — Pourquoi le TMMi ?
-Pourquoi la communauté des tests a-t-elle créé son propre modèle de maturité ?
+## Q1 — Sources d'inspiration
+Quelles sont les principales sources d'inspiration du TMMi ?
 
-- A) Parce que les tests accaparent 30 à 40 % des budgets, mais sont peu traités dans CMMi
-- B) Parce que CMMi exige un modèle séparé pour chaque discipline du génie logiciel
-- C) Pour remplacer la norme IEEE 829, jugée trop lourde pour les petites organisations
-- D) Pour certifier les testeurs individuellement, comme le fait l'ISTQB pour ses membres
+- A) CMM et CMMi (SEI), et le TMM de Burnstein
+- B) CMMi et la norme IEEE 829-2008
+- C) ISO 9001 et le modèle en V augmenté
+- D) Le manifeste agile et le TMM de Burnstein
 
 **Réponse :** A
-**Explication :** Le TMMi s'inspire principalement de **CMM/CMMi** (SEI) et du **TMM** d'I. Burnstein (Illinois Institute of Technology).
+**Explication :** Le TMMi s'inspire du **CMM/CMMi** (dont il reprend la structure, ce qui facilite l'intégration des deux modèles) et du **TMM** d'Ilene Burnstein. Il a été créé parce que les tests accaparent 30 à 40 % des budgets, mais reçoivent peu d'importance dans le CMMi.
 
 ---
 
-## Q2 — Définition du test selon TMMi
-Selon le TMMi, le test inclut :
+## Q2 — Une revue, est-ce du test ? (mise en situation)
+Une équipe inspecte un document d'exigences, sans exécuter aucun code. Selon la définition du TMMi, est-ce du test ?
 
-- A) Seulement le débogage et la correction des défauts trouvés par les usagers
-- B) Seulement les revues et inspections, puisque l'exécution relève du débogage
-- C) Toutes les activités du cycle de vie, statiques et dynamiques, liées aux produits
-- D) Seulement l'exécution dynamique du code, afin de trouver des défaillances avant la livraison
+- A) Oui : le test inclut les activités statiques du cycle de vie
+- B) Non : c'est de l'assurance qualité, une activité distincte du test
+- C) Oui, mais seulement à partir du niveau 3, avec les revues
+- D) Non : le test exige d'exécuter le logiciel sur des données
+
+**Réponse :** A
+**Explication :** Selon le TMMi, le test regroupe **toutes les activités du cycle de vie, statiques et dynamiques**, de planification, de préparation et d'évaluation des produits et artéfacts. Une revue est donc du test **statique**, quel que soit le niveau de maturité.
+
+---
+
+## Q3 — Les buts du test selon le TMMi
+La définition TMMi du test vise trois buts. Lequel **n'en fait pas partie** ?
+
+- A) Déterminer qu'ils satisfont leurs exigences
+- B) Prouver l'absence de défauts
+- C) Détecter des défauts
+- D) Démontrer qu'ils sont propices à l'utilisation
+
+**Réponse :** B
+**Explication :** Les trois buts : **déterminer** que les produits satisfont leurs exigences, **démontrer** qu'ils sont propices à l'utilisation, **détecter** des défauts. Prouver l'absence de défauts est impossible (principe vu au cours 08).
+
+---
+
+## Q4 — Quel niveau ? (mise en situation)
+Dans une organisation, les tests sont faits à la fin, s'il reste du temps, par le développeur, qui corrige au fur et à mesure. Les succès dépendent de deux employés-clés et ne se répètent pas d'un projet à l'autre. Quel niveau TMMi ?
+
+- A) Niveau 3, défini
+- B) Aucun niveau : il faut au moins un plan pour être classé
+- C) Niveau 1, initial
+- D) Niveau 2, géré
 
 **Réponse :** C
-**Explication :** La définition inclut les activités **statiques** (revues, inspections), et pas seulement l'exécution.
+**Explication :** Niveau **1** : processus chaotique, succès reposant sur des « héros », tests ad hoc après le codage, **test et débogage indissociables**, succès non répétables. Tout le monde est au moins au niveau 1 : il n'y a pas de niveau 0.
 
 ---
 
-## Q3 — Ordre des niveaux
-Quel est l'ordre des niveaux du TMMi, du plus bas au plus haut ?
+## Q5 — Quel niveau ? (mise en situation)
+Une organisation a une stratégie et des plans de tests, gère les risques, rend le suivi des tests visible au management et utilise des techniques de conception de tests fonctionnels. Par contre, les testeurs n'interviennent qu'une fois le code terminé. Quel niveau TMMi ?
 
-- A) Initial, Géré, Défini, Mesuré, Optimisé
-- B) Initial, Défini, Géré, Optimisé, Mesuré
-- C) Initial, Répétable, Défini, Géré, Optimisé
-- D) Négligeable, Marginal, Critique, Catastrophique
-
-**Réponse :** A
-**Explication :** 1 Initial, 2 Géré, 3 Défini, 4 Mesuré, 5 Optimisé. C correspond aux niveaux d'intégrité IEEE 829. D ressemble à l'ancien CMM.
-
----
-
-## Q4 — Niveau 1
-Quelle caractéristique décrit le **niveau 1 (Initial)** ?
-
-- A) Un programme de mesure est institutionnalisé et les décisions sont basées sur des faits mesurés
-- B) Le test est intégré dans tout le cycle de vie, avec un groupe de test indépendant et un programme de formation des testeurs
-- C) L'accent est mis sur la prévention des défauts et l'amélioration continue du processus de test
-- D) Processus chaotique reposant sur des « héros » ; test et débogage confondus ; but : montrer que ça marche
+- A) Niveau 4, mesuré
+- B) Niveau 3, défini
+- C) Niveau 1, initial
+- D) Niveau 2, géré
 
 **Réponse :** D
-**Explication :** Au niveau 1, les tests sont ad hoc et faits **après** le développement. Les succès ne sont pas répétables, et on manque de ressources, de personnel qualifié et d'outils. Le niveau 1 n'a **aucun** *Process Area*.
+**Explication :** Tout ça décrit le niveau **2**, mais l'indice clé est : « le test est **toujours considéré comme une activité post-développement** ». Au niveau 3, le test est **intégré dans tout le cycle de vie** et planifié dès le début du projet.
 
 ---
 
-## Q5 — Niveau 2
-Quelle caractéristique décrit le **niveau 2 (Géré)** ?
+## Q6 — Quel niveau ? (mise en situation)
+Les tests sont planifiés dès le début du projet, un groupe de test et un programme de formation existent, des revues par les pairs commencent et on considère les tests non fonctionnels. Il n'y a pas encore de programme de mesure. Quel niveau TMMi ?
 
-- A) L'amélioration repose sur des processus de test contrôlés statistiquement et mesurés
-- B) Les tests sont faits de façon ad hoc, sans plan, pour montrer que le logiciel marche
-- C) Test et débogage séparés, stratégie et plans établis, mais le test vient après le développement
-- D) Le test est pleinement intégré au cycle de vie, planifié dès le début du projet et confié à un groupe dédié
-
-**Réponse :** C
-**Explication :** Au niveau 2, on utilise aussi la gestion du risque et des techniques de conception de tests fonctionnels, et on introduit des niveaux de tests. L'objectif principal est de s'assurer que le logiciel **rencontre ses exigences**.
-
----
-
-## Q6 — Process Areas du niveau 2
-Lequel de ces éléments est un *Process Area* du **niveau 2** ?
-
-- A) Prévention des défauts
-- B) Planification des tests
-- C) Programme de formation en tests
-- D) Mesure des tests
+- A) Niveau 5, optimisé
+- B) Niveau 3, défini
+- C) Niveau 4, mesuré
+- D) Niveau 2, géré
 
 **Réponse :** B
-**Explication :** Les PA du niveau 2 sont : politique et stratégie de test, **planification des tests**, suivi et contrôle des tests, conception et exécution des tests, environnement de test.
+**Explication :** Niveau **3** : test **intégré au cycle de vie**, groupe de tests et formation (le test devient une profession), **début** des revues par les pairs et des tests non fonctionnels. Le programme de mesure institutionnalisé caractérise le niveau 4.
 
 ---
 
-## Q7 — Niveau 3
-Quelle caractéristique décrit le **niveau 3 (Défini)** ?
+## Q7 — Revues par les pairs : quel niveau ? (mise en situation)
+L'organisation utilise les revues par les pairs non seulement pour trouver des défauts, mais aussi pour **évaluer la qualité** du logiciel, avec des critères quantitatifs. Quel niveau TMMi ?
 
-- A) Test intégré au cycle de vie dès le début ; groupe de test, formation ; revues par les pairs et non-fonctionnel
-- B) Groupe dédié à l'amélioration continue et accent mis sur la prévention des défauts du logiciel
-- C) Mesures institutionnalisées et revues avancées servant à évaluer la qualité du logiciel produit
-- D) Test séparé du débogage, avec stratégie et plans, mais réalisé seulement après le développement du logiciel
-
-**Réponse :** A
-**Explication :** Les PA du niveau 3 sont : organisation des tests (centre d'expertise), programme de formation, intégration des tests dans le cycle de vie, tests non fonctionnels, revues par les pairs.
-
----
-
-## Q8 — Niveau 4
-Quelle caractéristique décrit le **niveau 4 (Mesuré)** ?
-
-- A) Test intégré au cycle de vie, groupe de test indépendant, formation, premières revues par les pairs et tests non fonctionnels
-- B) Stratégie et plans de tests établis, mais test encore vu comme post-développement
-- C) Programme de mesure institutionnalisé ; décisions basées sur des faits ; revues pour évaluer la qualité
-- D) Processus statistiquement contrôlés et accent mis sur la prévention des défauts
+- A) Niveau 5, optimisé
+- B) Niveau 2, géré
+- C) Niveau 4, mesuré
+- D) Niveau 3, défini
 
 **Réponse :** C
-**Explication :** Les PA du niveau 4 sont : mesure des tests, évaluation de la qualité du logiciel, revues par les pairs avancées.
+**Explication :** Piège classique. Les revues par les pairs **commencent** au niveau **3**. Au niveau **4**, ce sont des **revues avancées** qui servent aussi à **évaluer la qualité**, et les artéfacts sont évalués avec des critères quantitatifs.
 
 ---
 
-## Q9 — Niveau 5
-Quelle caractéristique décrit le **niveau 5 (Optimisé)** ?
+## Q8 — Quel niveau ? (mise en situation)
+Un groupe dédié à l'amélioration des tests analyse les causes des défauts pour éviter qu'ils se reproduisent, à partir de processus de test statistiquement contrôlés. Quel niveau TMMi ?
 
-- A) Programme de mesure institutionnalisé, décisions basées sur des faits et revues servant à évaluer la qualité
-- B) Premières revues par les pairs et premiers tests non fonctionnels planifiés
-- C) Processus statistiquement contrôlés, prévention des défauts et groupe dédié à l'amélioration
-- D) Test intégré au cycle de vie et considéré comme une profession à part entière
-
-**Réponse :** C
-**Explication :** Les PA du niveau 5 sont : prévention des défauts, contrôle de la qualité, optimisation (amélioration continue) du processus de test.
-
----
-
-## Q10 — Association niveau ↔ Process Area
-À quel niveau appartient le *Process Area* « Tests non fonctionnels » ?
-
-- A) Niveau 5
-- B) Niveau 3
-- C) Niveau 4
-- D) Niveau 2
-
-**Réponse :** B
-**Explication :** C'est au niveau 3 (Défini) qu'on commence à considérer les tests non fonctionnels (performance, sécurité, etc.).
-
----
-
-## Q11 — Association niveau ↔ Process Area
-À quel niveau appartiennent les « revues par les pairs **avancées** » ?
-
-- A) Niveau 2
-- B) Niveau 4
-- C) Niveau 5
-- D) Niveau 3
-
-**Réponse :** B
-**Explication :** Les revues par les pairs (de base) sont au niveau 3. Les revues **avancées**, qui servent à évaluer la qualité en plus de trouver des défauts, sont au niveau 4.
-
----
-
-## Q12 — Structure du TMMi
-Quelle structure décrit correctement l'organisation du TMMi ?
-
-- A) Les mêmes Process Areas se retrouvent à tous les niveaux ; seuls leurs buts deviennent plus exigeants
-- B) Chaque niveau (y compris 1) a des Process Areas, avec éléments requis (GP, SP), attendus (GG, SG) et informatifs
-- C) Chaque niveau correspond à un ensemble de documents IEEE 829 à produire, du MTP jusqu'au MTR
-- D) Chaque niveau (sauf 1) a des Process Areas, avec éléments requis (GG, SG), attendus (GP, SP) et informatifs
+- A) Niveau 4, mesuré (programme de mesure)
+- B) Niveau 2, géré
+- C) Niveau 3, défini
+- D) Niveau 5, optimisé
 
 **Réponse :** D
-**Explication :** La structure est inspirée de celle du CMMi, ce qui facilite l'intégration des deux modèles, qui sont complémentaires.
+**Explication :** Niveau **5** : amélioration continue basée sur des processus **statistiquement contrôlés**, **prévention des défauts** et **groupe dédié** à l'amélioration des tests. Le niveau 4 mesure, mais ne vise pas encore la prévention.
 
 ---
 
-## Q13 — Buts génériques vs spécifiques
-Quelle est la différence entre un but **générique** (GG) et un but **spécifique** (SG) ?
+## Q9 — Process Area : environnement de test
+La Process Area « Environnement de test » appartient à quel niveau ?
 
-- A) Le GG est optionnel (informatif) ; le SG est requis pour atteindre le niveau
-- B) Le GG est commun à plusieurs Process Areas ; le SG est propre à un seul PA
-- C) Le SG est commun à plusieurs niveaux ; le GG est propre à un seul niveau
-- D) Le GG s'applique au niveau 2 seulement ; le SG s'applique aux niveaux 3 à 5
+- A) Niveau 4, mesuré
+- B) Niveau 2, géré
+- C) Niveau 3, défini
+- D) Niveau 5, optimisé
 
 **Réponse :** B
-**Explication :** Les deux types de buts sont des éléments **requis**. Les pratiques (GP, SP) sont des éléments **attendus**.
+**Explication :** Niveau 2 : politique et stratégie de test, planification des tests, suivi et contrôle, conception et exécution, **environnement de test**. Ce sont les bases d'un processus géré.
 
 ---
 
-## Q14 — Niveau d'une organisation
-Une organisation sépare le test du débogage et rédige une stratégie et des plans de tests. Par contre, les tests ne commencent qu'après le codage, et il n'y a ni formation en tests ni revue par les pairs. Quel est son niveau TMMi le plus probable ?
+## Q10 — Process Area : qualité
+La Process Area « **Contrôle** de la qualité » appartient à quel niveau ?
 
-- A) Niveau 2
-- B) Niveau 4
-- C) Niveau 1
-- D) Niveau 3
+- A) Niveau 3, défini
+- B) Niveau 2, géré
+- C) Niveau 5, optimisé
+- D) Niveau 4, mesuré (évaluation de la qualité)
 
-**Réponse :** A
-**Explication :** La séparation test/débogage, la stratégie et les plans correspondent au niveau 2. Le test vu comme une activité post-développement est caractéristique du niveau 2 : l'intégration au cycle de vie, la formation et les revues arrivent au niveau 3.
+**Réponse :** C
+**Explication :** Piège de vocabulaire. Le **contrôle** de la qualité est au niveau **5**, avec la prévention des défauts et l'optimisation du processus. L'**évaluation** de la qualité du logiciel est au niveau **4**, avec la mesure des tests et les revues avancées.
 
 ---
 
-## Q15 — Objectif des tests selon le niveau
-Comment évolue l'objectif des tests d'un niveau TMMi à l'autre ?
+## Q11 — Process Areas du niveau 3
+Quelles Process Areas appartiennent au niveau 3 ?
+I. Programme de formation en tests
+II. Revues par les pairs
+III. Planification des tests
+IV. Tests non fonctionnels
 
-- A) Niv. 1 : prévenir les défauts → Niv. 2 : évaluer la qualité → plus haut : montrer que ça marche
-- B) Niv. 1 : trouver des défauts → Niv. 2 : montrer que ça marche → plus haut : mesurer la qualité, puis certifier le processus
-- C) L'objectif ne change pas : à tous les niveaux, on cherche à trouver le plus de défauts possible
-- D) Niv. 1 : montrer que ça marche → Niv. 2 : vérifier les exigences → plus haut : évaluer la qualité, puis prévenir
+- A) I, III et IV
+- B) II et IV seulement
+- C) I, II et IV
+- D) I, II, III et IV
+
+**Réponse :** C
+**Explication :** Niveau 3 : organisation des tests, **programme de formation**, intégration au cycle de vie, **tests non fonctionnels**, **revues par les pairs**. La **planification des tests** est une Process Area du niveau **2**.
+
+---
+
+## Q12 — Éléments requis
+Dans une Process Area, lequel de ces éléments est **requis** ?
+
+- A) Les artéfacts typiques
+- B) Les buts spécifiques (SG)
+- C) Les sous-pratiques
+- D) Les pratiques spécifiques (SP)
+
+**Réponse :** B
+**Explication :** **Requis** : les buts génériques (GG) et spécifiques (SG). **Attendus** : les pratiques génériques (GP) et spécifiques (SP). **Informatifs** : sous-pratiques, artéfacts typiques, notes. Retiens : les **buts** sont requis, les **pratiques** sont attendues.
+
+---
+
+## Q13 — Générique ou spécifique ?
+Un but s'applique de la même façon à « Planification des tests » et à « Environnement de test ». Qu'est-ce que c'est ?
+
+- A) Une pratique spécifique (SP)
+- B) Un élément informatif
+- C) Un but spécifique (SG)
+- D) Un but générique (GG)
 
 **Réponse :** D
-**Explication :** La maturité fait passer d'une vision « ça marche » à une vision de **qualité mesurée** et de **prévention**.
+**Explication :** Un but **générique** est **commun à plusieurs** Process Areas. Un but **spécifique** est propre à **une seule** Process Area.
+
+---
+
+## Q14 — Le niveau 1
+Combien de Process Areas le niveau 1 (initial) contient-il ?
+
+- A) Aucune, par définition du modèle
+- B) Cinq, comme le niveau 2
+- C) Deux : exécution et débogage
+- D) Une : « Politique et stratégie de test »
+
+**Réponse :** A
+**Explication :** « Chaque niveau (**sauf le premier**) est composé de Process Areas. » Le niveau 1 n'a aucune exigence : c'est le point de départ de toute organisation.
+
+---
+
+## Q15 — Objectif des tests au niveau 2
+Quel est l'objectif principal des tests au niveau 2 (géré) ?
+
+- A) S'assurer que le logiciel rencontre ses exigences
+- B) Montrer que le logiciel fonctionne
+- C) Prévenir l'apparition des défauts
+- D) Évaluer la qualité du logiciel à l'aide de mesures quantitatives
+
+**Réponse :** A
+**Explication :** L'objectif évolue d'un niveau à l'autre. Niveau 1 : **montrer que ça fonctionne**. Niveau 2 : **s'assurer que le logiciel rencontre ses exigences**. Niveau 4 : évaluer la qualité par la mesure. Niveau 5 : **prévenir** les défauts.
